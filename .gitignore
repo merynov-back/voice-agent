@@ -1,4 +1,49 @@
-.env
-.venv/
+# --- Python ---
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- LiveKit ---
+# session recordings from `console --record`
+console-recordings/
+
+# --- Build ---
+build/
+dist/
+*.egg-info/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Test and linter caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE / editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Tools / agents ---
+.claude/settings.local.json
+
+# --- Local docs ---
+REVIEW.md
